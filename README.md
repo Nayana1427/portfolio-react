@@ -4,7 +4,7 @@ A modern and responsive personal portfolio website built with **React** and **Vi
 
 ## 🚀 Live Demo
 
-🔗 https://nayana1427.github.io/portfolio/
+🔗 https://nayana1427.github.io/portfolio-react/
 
 ## 👩‍💻 About Me
 
