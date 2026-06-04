@@ -1,16 +1,121 @@
-# React + Vite
+# 🌟 Nayana D Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built with **React** and **Vite** to showcase my skills, projects, and professional profile.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://nayana1427.github.io/portfolio/
 
-## React Compiler
+## 👩‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am a Computer Science Engineering student passionate about:
 
-## Expanding the ESLint configuration
+* 🌐 Web Development
+* 📊 Data Analytics
+* 🐍 Python Programming
+* 📈 Power BI & Data Visualization
+* 💡 Building real-world solutions using technology
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* Responsive Design
+* Modern UI/UX
+* Smooth Navigation
+* Skills Showcase
+* Projects Section
+* Contact Information
+* GitHub Pages Deployment
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+* React.js
+* Vite
+* JavaScript
+* HTML5
+* CSS3
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+
+### Data Analytics
+
+* Python
+* SQL
+* Excel
+* Power BI
+
+## 📂 Project Structure
+
+```text
+portfolio-react/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 📌 Skills
+
+* HTML
+* CSS
+* JavaScript
+* React
+* Python
+* SQL
+* Excel
+* Power BI
+* Git & GitHub
+
+## 🚀 Featured Projects
+
+### 📊 Energy Analysis Dashboard
+
+Data analysis project using Python and visualization techniques to generate insights from energy consumption data.
+
+### 💻 Full Stack Development Project
+
+Web application demonstrating frontend and backend development concepts.
+
+## 📬 Contact
+
+📧 Email: [dnayum02@gmail.com](mailto:dnayum02@gmail.com)
+
+🐙 GitHub: https://github.com/Nayana1427
+
+🌐 Portfolio: https://nayana1427.github.io/portfolio/
+
+## 🏆 Future Improvements
+
+* Add Project Screenshots
+* Add Resume Download
+* Add Certifications Section
+* Add Dark/Light Theme Toggle
+* Add Blog Section
+* Add Backend Contact Form
+
+## ⭐ Support
+
+If you like this project, please consider giving it a star on GitHub.
+
+---
+
+© 2025 Nayana D | Web Developer & Data Analyst
